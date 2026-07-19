@@ -1,0 +1,6 @@
+{
+  "name": "The Last Pour",
+  "description": "A desktop-first pixel-art tavern game where you drink and chat with an AI bartender while playing minigames.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": []
+}
